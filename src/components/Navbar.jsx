@@ -40,6 +40,7 @@ export function Navbar() {
   };
 
   return (
+    <>
     <header className="sticky top-0 z-50 h-[72px] w-full border-b border-border bg-bg/85 backdrop-blur-md transition-colors duration-200">
       <div className="mx-auto flex h-full max-w-[1200px] items-center justify-between px-5 sm:px-10">
 
@@ -100,11 +101,12 @@ export function Navbar() {
           </button>
         </div>
       </div>
+    </header>
 
-      {/* Mobile Drawer */}
+      {/* Mobile Drawer — rendered outside <header> so backdrop-blur-md doesn't trap position: fixed */}
       {isMobileMenuOpen && (
         <div
-          className="fixed inset-x-0 top-[72px] bottom-0 z-40 bg-bg/95 backdrop-blur-xl border-b border-border flex flex-col justify-between overflow-y-auto p-6 lg:hidden"
+          className="fixed inset-x-0 top-[72px] bottom-0 z-50 bg-bg/95 backdrop-blur-xl border-b border-border flex flex-col justify-between overflow-y-auto p-6 lg:hidden"
           role="dialog"
           aria-modal="true"
           aria-label="Mobile Navigation Drawer"
@@ -144,6 +146,6 @@ export function Navbar() {
           </div>
         </div>
       )}
-    </header>
+    </>
   );
 }
