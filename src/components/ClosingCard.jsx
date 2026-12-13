@@ -4,7 +4,7 @@ import { Mail, Sparkles } from 'lucide-react';
 
 export function ClosingCard() {
   return (
-    <div className="relative mx-auto max-w-[1200px] px-5 sm:px-10 pb-16 sm:pb-24">
+    <div className="relative mx-auto max-w-[1200px] px-5 sm:px-10 pt-12 sm:pt-16 pb-16 sm:pb-24">
       {/* 
         Large Glass Card:
         Faint 56px grid and soft glow appear in hero and closing card only.
