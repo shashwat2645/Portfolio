@@ -147,6 +147,20 @@ export const content = {
     heading: { regular: "Verified", gradient: "Credentials" },
     items: [
       {
+        id: "udemy-java-bootcamp",
+        title: "Java Bootcamp",
+        issuer: "Udemy",
+        year: "2026",
+        verifyUrl: "https://www.udemy.com/certificate/UC-2758672a-0626-429f-a959-4a2f822a4341/"
+      },
+      {
+        id: "udemy-sql-beginners",
+        title: "SQL for Beginners",
+        issuer: "Udemy",
+        year: "2026",
+        verifyUrl: "https://www.udemy.com/certificate/UC-cd2855b4-fe28-4cfc-b8fa-433dfe5de506/"
+      },
+      {
         id: "oracle-agentic-ai",
         title: "Oracle Agentic AI Foundations Associate",
         issuer: "Oracle",
